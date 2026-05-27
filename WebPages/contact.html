@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="../Icons/favicon.svg">
+<link rel="alternate icon" href="../Icons/favicon.svg">
+<title>Contact · Orthaude</title>
+<meta name="description" content="Book a free 30-minute automation audit with Orthaude. We'll identify your top three opportunities and show you exactly what's possible — no jargon, no commitment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="ring" aria-hidden="true"></div>
+<div class="bg-glow"></div>
+<div class="bg-glow2"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="../Icons/orthaude-mark.svg" class="nav-mark" alt="" aria-hidden="true" width="30" height="30">Orthaude
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html">Services</a></li>
+    <li><a href="agents.html">Agents</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="contact.html" class="btn-nav">Book audit</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+  <ul>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="agents.html">Agents</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="btn-primary nav-mobile-cta">Book a free audit</a>
+</div>
+
+<div class="page-wrap">
+<main>
+
+<section>
+  <div class="page-header">
+    <div class="hero-kicker">
+      <span class="kicker-line"></span>
+      <span class="kicker-text">04 — Get started</span>
+    </div>
+    <h1 class="page-title">Ready to reclaim your team's <em>time</em>?</h1>
+    <p class="page-sub">Book a free 30-minute automation audit. We'll identify your top three opportunities and show you exactly what's possible — no jargon, no commitment.</p>
+    <div class="page-divider"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <div class="contact-layout">
+
+      <div class="reveal">
+        <h2>Let's talk about what automation can do for your <em>business</em>.</h2>
+        <p>Every engagement begins with a free 30-minute audit. We listen, we map, and we show you exactly where the biggest opportunities are — before any commitment is made.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail">
+            <span class="cd-label">Location</span>
+            <span class="cd-value">Nairobi, Kenya</span>
+          </div>
+          <div class="contact-detail">
+            <span class="cd-label">Serving</span>
+            <span class="cd-value">Kenya · East Africa · Remote worldwide</span>
+          </div>
+          <div class="contact-detail">
+            <span class="cd-label">Email</span>
+            <span class="cd-value">Orthaude@gmail.com</span>
+          </div>
+          <div class="contact-detail">
+            <span class="cd-label">Response time</span>
+            <span class="cd-value">Within 24 hours</span>
+          </div>
+        </div>
+
+        <div class="contact-divider"></div>
+
+        <div class="contact-reassurance">
+          <div class="cr-item"><span class="cr-dot"></span>Free audit — no cost, no commitment</div>
+          <div class="cr-item"><span class="cr-dot"></span>30 minutes, structured and focused</div>
+          <div class="cr-item"><span class="cr-dot"></span>We identify your top 3 automation wins</div>
+          <div class="cr-item"><span class="cr-dot"></span>You keep the roadmap regardless</div>
+          <div class="cr-item"><span class="cr-dot"></span>No jargon, no pressure</div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="cf-fname">First name</label>
+              <input id="cf-fname" type="text" class="form-input" placeholder="Your first name" autocomplete="given-name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cf-lname">Last name</label>
+              <input id="cf-lname" type="text" class="form-input" placeholder="Your last name" autocomplete="family-name">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-email">Work email</label>
+            <input id="cf-email" type="email" class="form-input" placeholder="you@company.com" autocomplete="work email">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-company">Company name</label>
+            <input id="cf-company" type="text" class="form-input" placeholder="Your company" autocomplete="organization">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-size">Team size</label>
+            <select id="cf-size" class="form-select">
+              <option value="" disabled selected>Select team size</option>
+              <option>1–5 people</option>
+              <option>6–20 people</option>
+              <option>21–50 people</option>
+              <option>51–200 people</option>
+              <option>200+ people</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-message">What's your biggest operational time drain right now?</label>
+            <textarea id="cf-message" class="form-textarea" placeholder="The more specific you are, the more useful your audit will be…"></textarea>
+          </div>
+          <div class="form-submit">
+            <p class="form-note">Free · No commitment · Reply within 24 hours</p>
+            <button type="submit" class="btn-primary" id="submit-btn">Book my audit →</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo"><img src="../Icons/orthaude-mark.svg" class="footer-mark" alt="" aria-hidden="true" width="26" height="26">Orthaude</a>
+      <p class="footer-tagline">Intelligent automation and AI agents for Kenyan and East African businesses ready to scale.</p>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/company/orthaude/?viewAsMember=true" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/Orthaude" target="_blank" rel="noopener">Twitter / X</a>
+        <a href="https://www.instagram.com/orthaude?igsh=MW55MDVmbDRqcWUzaQ%3D%3D&utm_source=qr" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="agents.html">Agents</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Workflow Automation</a></li>
+        <li><a href="services.html">AI Agent Deployment</a></li>
+
+        <li><a href="services.html">AI Readiness Consulting</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><span>Nairobi, Kenya</span></li>
+        <li><a href="mailto:Orthaude@gmail.com">Orthaude@gmail.com</a></li>
+        <li><a href="contact.html">Book a free audit →</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 Orthaude · All rights reserved</div>
+    <div class="footer-legal">
+      <a href="#">Privacy policy</a>
+      <a href="#">Terms of service</a>
+      <a href="#">Cookie policy</a>
+    </div>
+  </div>
+</footer>
+
+</div><!-- .page-wrap -->
+<script src="orthaude-shared.js" defer></script>
+
+</body>
+</html>

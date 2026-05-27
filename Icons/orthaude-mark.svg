@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 12 76 72" width="100" height="100">
+  <!-- Tight viewBox crops to content bounds — mark fills its allocated space fully -->
+  <!-- Ring: cx=48,cy=50,r=29 → left=19,right=77,top=21,bottom=79               -->
+  <!-- Dot: cx=74,cy=28,r=11  → left=63,right=85,top=17,bottom=39               -->
+  <!-- viewBox padding: 5px each side                                             -->
+  <circle cx="48" cy="50" r="29" fill="#F8FAFB"/>
+  <circle cx="48" cy="50" r="18" fill="#070F1C"/>
+  <circle cx="74" cy="28" r="11" fill="#2AAF82"/>
+</svg>

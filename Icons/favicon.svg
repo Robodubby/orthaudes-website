@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Orthaude Favicon — 32×32 native, bold geometry -->
+  <rect width="32" height="32" rx="6" fill="#070F1C"/>
+  <!-- Ring -->
+  <circle cx="14" cy="17" r="10" fill="#F8FAFB"/>
+  <circle cx="14" cy="17" r="6"  fill="#070F1C"/>
+  <!-- Signal dot -->
+  <circle cx="25" cy="7"  r="5"  fill="#2AAF82"/>
+</svg>

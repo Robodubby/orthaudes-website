@@ -1,0 +1,75 @@
+.pitch { padding:8vh 6% 10vh; position:relative; z-index:1; }
+.pitch-inner { max-width:1400px; margin:0 auto; }
+.pitch-quote { border-left:1.5px solid var(--signal); padding:3rem 0 3rem 3.5rem; margin-bottom:9vh; }
+.pitch-quote blockquote { font-family:'Cormorant Garamond',serif; font-size:clamp(1.5rem,2.6vw,2.2rem); font-weight:300; font-style:italic; color:var(--off); line-height:1.6; max-width:820px; }
+
+.pitch-grid { display:grid; grid-template-columns:1fr 1fr; gap:7rem; align-items:start; }
+.pitch-grid h3 { font-size:1rem; font-weight:500; margin-bottom:2rem; letter-spacing:-.01em; }
+.pitch-pts { list-style:none; display:flex; flex-direction:column; gap:1.25rem; }
+.pitch-pts li { display:flex; gap:1rem; font-size:.875rem; color:var(--muted); line-height:1.85; font-weight:300; }
+.pitch-pts li::before { content:''; width:4px; height:4px; background:var(--signal); border-radius:50%; flex-shrink:0; margin-top:10px; }
+
+.values { border-top:.5px solid var(--border); padding:10vh 6%; position:relative; z-index:1; }
+.values-inner { max-width:1400px; margin:0 auto; }
+.values-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border); border:.5px solid var(--border); border-radius:8px; overflow:hidden; margin-top:5rem; }
+.value-card { background:rgba(11, 30, 61, 0.55); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border:0.5px solid rgba(42,175,130,0.18); box-shadow:0 8px 32px rgba(0,0,0,0.30), inset 0 1px 0 rgba(255,255,255,0.06); padding:3rem 2.5rem; position:relative; overflow:hidden; }
+.value-card:hover { background:var(--surface); box-shadow:0 14px 44px rgba(42,175,130,0.18), 0 2px 8px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.08); border-color:rgba(42,175,130,0.32); }
+
+/* VALUE CARD — HOVER ATMOSPHERE */
+.value-card::before {
+  content:'';
+  position:absolute; inset:0;
+  opacity:0;
+  will-change:opacity, transform;
+  transform:scale(1.08);
+  transition:opacity .55s cubic-bezier(.22,1,.36,1), transform .65s cubic-bezier(.22,1,.36,1);
+  z-index:0;
+}
+.value-card:hover::before { opacity:1; transform:scale(1); }
+.value-card > * { position:relative; z-index:1; }
+
+/* Precise — center-top focus: "laser clarity" */
+.value-card:nth-child(1)::before {
+  background:
+    radial-gradient(ellipse 90% 80% at 50% -10%, rgba(42,175,130,.20) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 110% 110%, rgba(26,95,156,.26) 0%, transparent 50%);
+}
+/* Authoritative — diagonal confidence: "corner-to-corner authority" */
+.value-card:nth-child(2)::before {
+  background:
+    radial-gradient(ellipse 80% 70% at -5% -5%, rgba(42,175,130,.22) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 80% at 108% 108%, rgba(26,95,156,.28) 0%, transparent 55%);
+}
+/* Human — warm bottom bloom: "grounded in people" */
+.value-card:nth-child(3)::before {
+  background:
+    radial-gradient(ellipse 80% 70% at 50% 115%, rgba(42,175,130,.22) 0%, transparent 55%),
+    radial-gradient(ellipse 55% 60% at -8% -8%, rgba(26,95,156,.24) 0%, transparent 50%);
+}
+
+/* Value label micro-animation */
+.value-label { font-family:'DM Mono',monospace; font-size:.6rem; color:var(--signal); letter-spacing:.18em; text-transform:uppercase; margin-bottom:1.25rem; display:block; transition:letter-spacing .4s cubic-bezier(.22,1,.36,1); }
+.value-card:hover .value-label { letter-spacing:.26em; }
+.value-title { font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:300; letter-spacing:-.02em; margin-bottom:1rem; }
+.value-desc { font-size:.85rem; color:var(--muted); line-height:1.85; font-weight:300; }
+
+.market { border-top:.5px solid var(--border); padding:10vh 6%; position:relative; z-index:1; }
+.market-inner { max-width:1400px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:7rem; align-items:center; }
+.market h2 { font-family:'Cormorant Garamond',serif; font-size:clamp(1.9rem,3vw,2.8rem); font-weight:300; letter-spacing:-.02em; line-height:1.25; margin-bottom:1.75rem; }
+.market h2 em { font-style:italic; color:var(--signal); }
+.market p { font-size:.925rem; color:var(--muted); line-height:1.9; font-weight:300; margin-bottom:1.75rem; }
+.market-stats { display:flex; flex-direction:column; gap:2rem; border-left:.5px solid var(--border); padding-left:3rem; }
+.market-stat-num { font-family:'Cormorant Garamond',serif; font-size:2.8rem; font-weight:300; letter-spacing:-.04em; line-height:1; margin-bottom:.5rem; }
+.market-stat-num em { font-style:normal; color:var(--signal); }
+.market-stat-label { font-size:.83rem; color:var(--muted); font-weight:300; line-height:1.6; }
+.market-stat-divider { width:100%; height:.5px; background:var(--border); }
+
+@media(max-width:1024px) {
+  .pitch-grid { grid-template-columns:1fr; gap:4rem; }
+  .values-grid { grid-template-columns:1fr; }
+  .market-inner { grid-template-columns:1fr; gap:4rem; }
+  .market-stats { border-left:none; padding-left:0; border-top:.5px solid var(--border); padding-top:2.5rem; }
+}
+@media(max-width:640px) {
+  .value-card { backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
